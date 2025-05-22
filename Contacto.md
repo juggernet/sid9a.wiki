@@ -1,2 +1,2 @@
 Pagina de contacto:
-*www.upjr.edu.mx
+* www.upjr.edu.mx
