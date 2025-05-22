@@ -1,2 +1,2 @@
 Bienvenidos a la materia de sistemas informáticos distribuidos
-Mayo-Agosto 2025
+Mayo-Agosto 2025![juggernet](https://www.google.com/url?sa=i&url=https%3A%2F%2Ffreebiesupply.com%2Flogos%2Fjuggernaut-logo%2F&psig=AOvVaw3PcgnnfUObb0ZVDKP6QF7g&ust=1748019684933000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMCA9MjGt40DFQAAAAAdAAAAABAE)
